@@ -4,12 +4,12 @@
 - [Quick Start](Quick-Start)
 
 ## 📦 Deployment & Updates
-- [Hosting Setup](Hosting-Setup.md)
-- [Releases & Updates](Releases-Updates.md)
+- [Hosting Setup](Hosting-Setup)
+- [Releases & Updates](Releases-Updates)
 
 ## 📊 Data & Storage
-- [Data & Persistence](Data-Persistence.md)
+- [Data & Persistence](Data-Persistence)
 
 ## 🆘 Help & Support
-- [Troubleshooting](Troubleshooting.md)
-- [Keyboard Shortcuts](Keyboard-Shortcuts.md)
+- [Troubleshooting](Troubleshooting)
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
