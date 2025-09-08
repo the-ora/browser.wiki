@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Common issues and solutions when working with Ora.
 
 ## Development Issues
