@@ -1,5 +1,3 @@
-# Keyboard Shortcuts
-
 Ora Browser includes various keyboard shortcuts for efficient navigation and control.
 
 ## Tabs
