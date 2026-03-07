@@ -1,22 +1,37 @@
-# Welcome to the Ora Wiki
+# Ora Browser Wiki
 
-This wiki contains comprehensive documentation for Ora development, deployment, and maintenance.
+> [!NOTE]
+> Ora is still in active development and is not ready for daily use yet.
 
-## What is Ora?
+Ora Browser is a native macOS browser built with SwiftUI, AppKit, and WebKit.
 
-Ora is a fast, secure, and beautiful browser built for macOS. Inspired by Safari and Arc, it delivers a clean, native experience that feels at home on macOS—without unnecessary bloat.
+## Start Here
 
-## What's in This Wiki
+- [Development Setup](Development-Setup)
+- [Project Structure](Project-Structure)
+- [Testing](Testing)
+- [Roadmap](Roadmap)
+- [Release Process](Release-Process)
 
-**For Users & Contributors:**
-- **Getting Started** - Quick setup guides for development and deployment
-- **Development** - Technical documentation for contributors and maintainers  
-- **Deployment & Updates** - Guides for hosting, releases, and the update system
+## Source of Truth
 
-## Need Help?
+The repository remains the source of truth for implementation details:
 
-- **New to contributing?** Start with our [main README](../README.md) and [Contributing Guidelines](../CONTRIBUTING.md)
-- **Having issues?** Check the [Troubleshooting](TROUBLESHOOTING.md) guide
-- **Questions?** Join our [Discord community](https://discord.gg/9aZWH52Zjm)
+- README: <https://github.com/the-ora/browser/blob/main/README.md>
+- Contributing guide: <https://github.com/the-ora/browser/blob/main/CONTRIBUTING.md>
+- Roadmap: <https://github.com/the-ora/browser/blob/main/ROADMAP.md>
+- Security guide: <https://github.com/the-ora/browser/blob/main/SECURITY.md>
 
----
+## Project Snapshot
+
+- Platform: macOS 15+
+- Language: Swift 5.9
+- UI stack: SwiftUI + AppKit
+- Engine: WebKit
+- Project generation: XcodeGen
+
+## Community
+
+- Website: <https://www.orabrowser.com>
+- Discord: <https://discord.gg/9aZWH52Zjm>
+- Repository: <https://github.com/the-ora/browser>
