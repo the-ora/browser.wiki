@@ -1,15 +1,28 @@
-# Ora Wiki
+## Ora Browser
 
-## 🚀 Getting Started
-- [Quick Start](Quick-Start)
+- [Home](Home)
 
-## 📦 Deployment & Updates
-- [Hosting Setup](Hosting-Setup)
-- [Releases & Updates](Releases-Updates)
+## Project
 
-## 📊 Data & Storage
-- [Data & Persistence](Data-Persistence)
+- [Roadmap](Roadmap)
+- [Contributing](Contributing)
+- [Code of Conduct](Code-of-Conduct)
+- [Security](Security)
 
-## 🆘 Help & Support
-- [Troubleshooting](Troubleshooting)
-- [Keyboard Shortcuts](Keyboard-Shortcuts)
+## Development
+
+- [Development Setup](Development-Setup)
+- [Testing](Testing)
+- [Project Structure](Project-Structure)
+- [XcodeGen Workflow](XcodeGen-Workflow)
+
+## Releases
+
+- [Release Process](Release-Process)
+- [Sparkle Updates](Sparkle-Updates)
+
+## Links
+
+- [Repository](https://github.com/the-ora/browser)
+- [Website](https://www.orabrowser.com)
+- [Discord](https://discord.gg/9aZWH52Zjm)
